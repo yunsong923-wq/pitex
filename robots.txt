@@ -1,0 +1,4 @@
+# 검색 사이트(구글·야후 재팬 등)가 이 홈페이지를 읽어도 된다는 안내
+User-agent: *
+Allow: /
+Sitemap: https://yunsong923-wq.github.io/pitex/sitemap.xml

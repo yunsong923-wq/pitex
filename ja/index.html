@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- pitex 일본어 소개 페이지 (구글·야후 재팬 검색에 잡히게 만든 안내 페이지)
+     · 주소: https://yunsong923-wq.github.io/pitex/ja/
+     · 글은 스토어의 일본어 소개 글을 바탕으로 썼습니다
+     · 검색 사이트가 읽는 정보(제목·설명·앱 정보)는 <head> 안에 있습니다 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 검색 결과에 나오는 제목 (60자 안팎) -->
+<title>pitex — 文字と画像を一緒に書ける Windows テキストエディタ・MD エディタ（AI 翻訳つき）</title>
+<!-- 검색 결과 제목 아래에 나오는 설명 (120자 안팎) -->
+<meta name="description" content="pitex は文字と画像・動画を一緒に書ける Windows 用テキストエディタ。マークダウン（MD）エディタ、docx・PDF・HTML 書き出し、画面キャプチャの文字抽出、AI 翻訳（12 か国語）、AI チャットに対応。1 か月無料体験。">
+<meta name="keywords" content="テキストエディタ,MDエディタ,マークダウンエディタ,メモ帳,Windows,AI翻訳,文字抽出,OCR,docx,pitex">
+<!-- 이 페이지의 정식 주소, 다른 언어 페이지 -->
+<link rel="canonical" href="https://yunsong923-wq.github.io/pitex/ja/">
+<link rel="alternate" hreflang="ja" href="https://yunsong923-wq.github.io/pitex/ja/">
+<link rel="alternate" hreflang="x-default" href="https://yunsong923-wq.github.io/pitex/">
+<link rel="icon" href="../icons/icon-192.png">
+<!-- SNS에 링크를 붙였을 때 보이는 카드 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="pitex — 文字と画像を一緒に書ける Windows テキストエディタ">
+<meta property="og:description" content="MD エディタ、docx・PDF 書き出し、文字抽出、AI 翻訳・AI チャットまで、ひとつの画面で。">
+<meta property="og:url" content="https://yunsong923-wq.github.io/pitex/ja/">
+<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/ja/shot1.jpg">
+<!-- 검색 사이트에 '이것은 Windows 앱입니다'라고 알려 주는 정보 (구조화 데이터) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "pitex",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "ProductivityApplication",
+  "inLanguage": "ja",
+  "description": "文字と画像・動画を一緒に書ける Windows 用テキストエディタ・マークダウンエディタ。docx・PDF・HTML 書き出し、文字抽出、AI 翻訳、AI チャット。",
+  "url": "https://yunsong923-wq.github.io/pitex/ja/",
+  "downloadUrl": "https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&gl=JP",
+  "screenshot": "https://yunsong923-wq.github.io/pitex/ja/shot1.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "1 か月無料体験" }
+}
+</script>
+<style>
+  /* 화면 모양: 밝은 바탕, 가운데 정렬, 휴대폰에서도 읽기 좋게 */
+  :root { --fg: #222; --muted: #666; --accent: #6a4fe0; --bg: #fafafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.75 "Yu Gothic UI", "Meiryo", "Hiragino Sans", sans-serif; color: var(--fg); background: var(--bg); }
+  header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 40px; text-align: center; }
+  header img { width: 72px; height: 72px; }
+  h1 { font-size: 30px; line-height: 1.4; margin: 12px 0 8px; }
+  .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 10px; font-weight: 700; margin: 4px; }
+  .btn.sub { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
+  .shots { display: grid; gap: 16px; margin: 32px 0; }
+  .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  h2 { font-size: 22px; margin: 36px 0 10px; border-left: 5px solid var(--accent); padding-left: 10px; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  .price li { list-style: "・"; }
+  footer { color: var(--muted); font-size: 13px; padding: 40px 20px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <img src="../icons/icon-192.png" alt="pitex のアイコン">
+  <h1>pitex — 文字と画像を一緒に書ける<br>Windows テキストエディタ</h1>
+  <p class="lead">マークダウン（MD）エディタ、docx・PDF・HTML 書き出し、文字抽出、AI 翻訳・AI チャットまで。<br>書いて、直して、実行まで、ひとつの画面で。</p>
+  <!-- Microsoft Store 일본 페이지로 가는 단추 -->
+  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&amp;gl=JP">Microsoft Store で入手（無料体験）</a>
+  <a class="btn sub" href="../">ブラウザで試す</a>
+</header>
+
+<main>
+  <!-- 화면 사진 3장 -->
+  <div class="shots">
+    <img src="shot1.jpg" width="1280" height="720" alt="pitex の編集画面：旅行記の文章と写真・吹き出しを一緒に書いたところ" loading="lazy">
+    <img src="shot2.jpg" width="1280" height="720" alt="pitex の画面：図形・波線・吹き出しで描いた絵日記" loading="lazy">
+    <img src="shot3.jpg" width="1280" height="720" alt="pitex の画面：チェックリストと表で作った週間予定" loading="lazy">
+  </div>
+
+  <h2>主な機能</h2>
+  <ul>
+    <li>直感的で強力な編集機能で docx ファイルを作成し、PDF や HTML にして共有</li>
+    <li>ルーラーと十字カーソルで文章を細かくコントロール</li>
+    <li>編集した文章を pitex ファイルとテキストファイル（.txt）に同時保存</li>
+    <li>マークダウンエディターの主な機能を備え、MD ファイルを作成・書き出し</li>
+    <li>画像・YouTube・動画を好きな大きさに調整、ドラッグ＆ドロップで貼り付け</li>
+    <li>文字の背景色、波線・ペンで書き込み（文字の下に書いた線は文字と一緒に動きます）</li>
+    <li>多彩なキャプチャ機能と、QR コードでスマホの写真を取り込んで文字を抽出</li>
+    <li>Web ファイルを開いて編集し、実行結果をプレビュー（V-Split Preview）</li>
+    <li>docx・PDF・HTML に書き出す前に、その形のままプレビュー</li>
+    <li>行番号と編集中の文字数をステータスバーに表示、文書のロック機能</li>
+    <li>文書内リンクで相互参照、選んだ文字をエディターの中でそのままウェブ検索</li>
+  </ul>
+
+  <h2>AI 翻訳・AI チャット</h2>
+  <ul>
+    <li>AI で選んだ言語に翻訳（現在 12 か国語：日本語・英語・韓国語・中国語など）</li>
+    <li>ChatGPT と会話する画面で、文章の手直し・翻訳・質問を言葉でお願い</li>
+    <li>AI と一緒にゲームやアプリを作り、V-Split Preview の実行画面ですぐ確認</li>
+  </ul>
+
+  <h2>料金</h2>
+  <ul class="price">
+    <li>1 か月の無料体験後、永久ライセンス 1.1 米ドル（税込）</li>
+    <li>初めての方には PC 1 台につき 1 回だけ、5 万トークンを無料で提供</li>
+    <li>トークンは必要な分だけチャージ：10 万トークンあたり韓国 1,700 ウォン、その他の国はこれと同じ価値の各国通貨でのストア価格（税込）</li>
+    <li>Pro モードはより高性能な AI を使うため、トークンを 2 倍消費します</li>
+  </ul>
+
+  <h2>動作環境</h2>
+  <ul>
+    <li>Windows 10 / Windows 11（Microsoft Store から入手）</li>
+    <li>画面の表示言語：日本語を含む 12 か国語</li>
+  </ul>
+
+  <p style="text-align:center;margin-top:32px">
+    <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&amp;gl=JP">Microsoft Store で入手</a>
+  </p>
+</main>
+
+<footer>
+  <a href="../privacy.html">プライバシーポリシー</a> ・ © pitex
+</footer>
+</body>
+</html>
