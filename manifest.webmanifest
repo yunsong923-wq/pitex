@@ -1,9 +1,9 @@
 {
-  "name": "pitex — 그림이 들어가는 메모장",
+  "name": "pitex — AI와 함께하는 문서 편집기",
   "short_name": "pitex",
-  "description": "글은 순수 txt로, 그림 상자는 짝꿍 파일로 저장하는 메모장",
+  "description": "글은 순수 txt로, 그림 상자는 짝꿍 파일로 저장하는 문서 편집기",
   "lang": "ko",
-  "start_url": "./",
+  "start_url": "./app/",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f0f0f3",
@@ -15,7 +15,7 @@
   ],
   "file_handlers": [
     {
-      "action": "./",
+      "action": "./app/",
       "accept": {
         "text/plain": [".txt"],
         "application/x-pitex": [".pitex"]
