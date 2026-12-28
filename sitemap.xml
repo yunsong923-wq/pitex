@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 검색 사이트에 알려 주는 페이지 목록 (사이트맵) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yunsong923-wq.github.io/pitex/ja/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://yunsong923-wq.github.io/pitex/ja/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://yunsong923-wq.github.io/pitex/en/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://yunsong923-wq.github.io/pitex/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://yunsong923-wq.github.io/pitex/privacy.html</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

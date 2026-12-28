@@ -10,12 +10,14 @@
 <!-- 검색 결과에 나오는 제목 (60자 안팎) -->
 <title>pitex — 文字と画像を一緒に書ける Windows テキストエディタ・MD エディタ（AI 翻訳つき）</title>
 <!-- 검색 결과 제목 아래에 나오는 설명 (120자 안팎) -->
-<meta name="description" content="pitex は文字と画像・動画を一緒に書ける Windows 用テキストエディタ。マークダウン（MD）エディタ、docx・PDF・HTML 書き出し、画面キャプチャの文字抽出、AI 翻訳（12 か国語）、AI チャットに対応。1 か月無料体験。">
+<meta name="description" content="pitex は文字と画像・動画を一緒に書ける Windows 用テキストエディタ。マークダウン（MD）エディタ、docx・PDF・HTML 書き出し、画面キャプチャの文字抽出、AI 翻訳（12 か国語）、AI チャットに対応。">
 <meta name="keywords" content="テキストエディタ,MDエディタ,マークダウンエディタ,メモ帳,Windows,AI翻訳,文字抽出,OCR,docx,pitex">
 <!-- 이 페이지의 정식 주소, 다른 언어 페이지 -->
 <link rel="canonical" href="https://yunsong923-wq.github.io/pitex/ja/">
+<link rel="alternate" hreflang="ko" href="https://yunsong923-wq.github.io/pitex/">
+<link rel="alternate" hreflang="en" href="https://yunsong923-wq.github.io/pitex/en/">
 <link rel="alternate" hreflang="ja" href="https://yunsong923-wq.github.io/pitex/ja/">
-<link rel="alternate" hreflang="x-default" href="https://yunsong923-wq.github.io/pitex/">
+<link rel="alternate" hreflang="x-default" href="https://yunsong923-wq.github.io/pitex/en/">
 <link rel="icon" href="../icons/icon-192.png">
 <!-- SNS에 링크를 붙였을 때 보이는 카드 -->
 <meta property="og:type" content="website">
@@ -23,7 +25,7 @@
 <meta property="og:title" content="pitex — 文字と画像を一緒に書ける Windows テキストエディタ">
 <meta property="og:description" content="MD エディタ、docx・PDF 書き出し、文字抽出、AI 翻訳・AI チャットまで、ひとつの画面で。">
 <meta property="og:url" content="https://yunsong923-wq.github.io/pitex/ja/">
-<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/ja/shot1.jpg">
+<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/en/poster.jpg">
 <!-- 검색 사이트에 '이것은 Windows 앱입니다'라고 알려 주는 정보 (구조화 데이터) -->
 <script type="application/ld+json">
 {
@@ -36,8 +38,8 @@
   "description": "文字と画像・動画を一緒に書ける Windows 用テキストエディタ・マークダウンエディタ。docx・PDF・HTML 書き出し、文字抽出、AI 翻訳、AI チャット。",
   "url": "https://yunsong923-wq.github.io/pitex/ja/",
   "downloadUrl": "https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&gl=JP",
-  "screenshot": "https://yunsong923-wq.github.io/pitex/ja/shot1.jpg",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "1 か月無料体験" }
+  "screenshot": "https://yunsong923-wq.github.io/pitex/en/poster.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
 <style>
@@ -52,8 +54,7 @@
   .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
   .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 10px; font-weight: 700; margin: 4px; }
   .btn.sub { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
-  .shots { display: grid; gap: 16px; margin: 32px 0; }
-  .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  .demo { display: block; width: 100%; height: auto; margin: 32px 0; border-radius: 12px; background: #000; box-shadow: 0 4px 18px rgba(0,0,0,.25); }   /* 동영상 칸 */
   h2 { font-size: 22px; margin: 36px 0 10px; border-left: 5px solid var(--accent); padding-left: 10px; }
   ul { padding-left: 1.3em; }
   li { margin: 4px 0; }
@@ -68,17 +69,14 @@
   <h1>pitex — 文字と画像を一緒に書ける<br>Windows テキストエディタ</h1>
   <p class="lead">マークダウン（MD）エディタ、docx・PDF・HTML 書き出し、文字抽出、AI 翻訳・AI チャットまで。<br>書いて、直して、実行まで、ひとつの画面で。</p>
   <!-- Microsoft Store 일본 페이지로 가는 단추 -->
-  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&amp;gl=JP">Microsoft Store で入手（無料体験）</a>
+  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ja-jp&amp;gl=JP">Microsoft Store で入手</a>
   <a class="btn sub" href="../app/">ブラウザで試す</a>
 </header>
 
 <main>
-  <!-- 화면 사진 3장 -->
-  <div class="shots">
-    <img src="shot1.jpg" width="1280" height="720" alt="pitex の編集画面：旅行記の文章と写真・吹き出しを一緒に書いたところ" loading="lazy">
-    <img src="shot2.jpg" width="1280" height="720" alt="pitex の画面：図形・波線・吹き出しで描いた絵日記" loading="lazy">
-    <img src="shot3.jpg" width="1280" height="720" alt="pitex の画面：チェックリストと表で作った週間予定" loading="lazy">
-  </div>
+  <!-- 검은 화면(다크 모드) 동영상: 소리 없이 저절로 재생되고 되풀이됨. 눌러서 멈추거나 소리를 켤 수 있음 -->
+  <video class="demo" src="../en/demo.mp4" poster="../en/poster.jpg" width="1920" height="1080" autoplay muted loop playsinline controls
+    aria-label="pitex のダークモードで議事録を作る動画：見出し、リスト、Excel 表の読み込み、グラフ、チェックボックス"></video>
 
   <h2>主な機能</h2>
   <ul>
@@ -104,10 +102,10 @@
 
   <h2>料金</h2>
   <ul class="price">
-    <li>1 か月の無料体験後、永久ライセンス 1.1 米ドル（税込）</li>
+    <li>永久ライセンス 1.1 米ドル（税込）</li>
     <li>初めての方には PC 1 台につき 1 回だけ、5 万トークンを無料で提供</li>
     <li>トークンは必要な分だけチャージ：10 万トークンあたり韓国 1,700 ウォン、その他の国はこれと同じ価値の各国通貨でのストア価格（税込）</li>
-    <li>Pro モードはより高性能な AI を使うため、トークンを 2 倍消費します</li>
+    <li>Sol（x2）はより高性能な AI を使うため、トークンを 2 倍消費します</li>
   </ul>
 
   <h2>動作環境</h2>
@@ -122,7 +120,7 @@
 </main>
 
 <footer>
-  <a href="../privacy.html">プライバシーポリシー</a> ・ © pitex
+  <a href="../privacy.html">プライバシーポリシー</a> ・ <a href="../">한국어</a> ・ <a href="../en/">English</a> ・ © pitex
 </footer>
 </body>
 </html>

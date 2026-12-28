@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- pitex 영어 소개 페이지 (한국어·일본어 페이지와 같은 모양, 글은 스토어 영어 소개 글을 바탕으로 씀) -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pitex — Document Editor with AI for Windows (Markdown, DOCX, PDF, HTML)</title>   <!-- 검색 결과의 제목 -->
+<meta name="description" content="Write with text, pictures and YouTube on one screen, then save as DOCX, PDF, HTML or Markdown. Extract text from screenshots, translate with AI into 12 languages, chat with ChatGPT, and preview code live.">   <!-- 검색 결과 제목 아래의 설명 -->
+<link rel="canonical" href="https://yunsong923-wq.github.io/pitex/en/">   <!-- 이 페이지의 정식 주소 -->
+<!-- 같은 내용의 다른 언어 페이지 (x-default = 그 밖의 언어를 쓰는 사람에게 보일 페이지) -->
+<link rel="alternate" hreflang="ko" href="https://yunsong923-wq.github.io/pitex/">
+<link rel="alternate" hreflang="en" href="https://yunsong923-wq.github.io/pitex/en/">
+<link rel="alternate" hreflang="ja" href="https://yunsong923-wq.github.io/pitex/ja/">
+<link rel="alternate" hreflang="x-default" href="https://yunsong923-wq.github.io/pitex/en/">
+<link rel="icon" href="../icons/icon-192.png">
+<!-- SNS에 링크를 붙였을 때 보이는 카드 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="pitex — Document Editor with AI for Windows (Markdown, DOCX, PDF, HTML)">
+<meta property="og:description" content="Write with text, pictures and YouTube on one screen, then save as DOCX, PDF, HTML or Markdown. Extract text from screenshots, translate with AI into 12 languages, chat with ChatGPT, and preview code live.">
+<meta property="og:url" content="https://yunsong923-wq.github.io/pitex/en/">
+<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/en/poster.jpg">
+<!-- 검색 사이트에 '이것은 Windows 앱입니다'라고 알려 주는 정보 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "pitex",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "ProductivityApplication",
+  "inLanguage": "en",
+  "description": "Write with text, pictures and YouTube on one screen, then save as DOCX, PDF, HTML or Markdown. Extract text from screenshots, translate with AI into 12 languages, chat with ChatGPT, and preview code live.",
+  "url": "https://yunsong923-wq.github.io/pitex/en/",
+  "downloadUrl": "https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=en-us&gl=US",
+  "screenshot": "https://yunsong923-wq.github.io/pitex/en/poster.jpg",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+  /* 화면 모양: 밝은 바탕, 가운데 정렬, 휴대폰에서도 읽기 좋게 */
+  :root { --fg: #222; --muted: #666; --accent: #6a4fe0; --bg: #fafafc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.75 "Segoe UI", system-ui, "Helvetica Neue", sans-serif; color: var(--fg); background: var(--bg); }
+  header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 40px; text-align: center; }
+  header img { width: 72px; height: 72px; }
+  h1 { font-size: 30px; line-height: 1.4; margin: 12px 0 8px; }
+  .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 10px; font-weight: 700; margin: 4px; }
+  .btn.sub { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
+  .demo { display: block; width: 100%; height: auto; margin: 32px 0; border-radius: 12px; background: #000; box-shadow: 0 4px 18px rgba(0,0,0,.25); }   /* 동영상 칸 */
+  h2 { font-size: 22px; margin: 36px 0 10px; border-left: 5px solid var(--accent); padding-left: 10px; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  .price li { list-style: "・"; }
+  footer { color: var(--muted); font-size: 13px; padding: 40px 20px; text-align: center; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <img src="../icons/icon-192.png" alt="pitex icon">
+  <h1>pitex — Document Editor<br>with AI for Windows</h1>
+  <p class="lead">Polish your writing, translate it, even build games and apps —<br>write, edit and run it all on one screen.</p>
+  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=en-us&amp;gl=US">Get it from Microsoft Store</a>
+  <a class="btn sub" href="../app/">Try it in your browser</a>
+</header>
+<main>
+  <!-- 검은 화면(다크 모드) 동영상: 소리 없이 저절로 재생되고 되풀이됨. 눌러서 멈추거나 소리를 켤 수 있음 -->
+  <video class="demo" src="demo.mp4" poster="poster.jpg" width="1920" height="1080" autoplay muted loop playsinline controls
+    aria-label="pitex in dark mode writing meeting notes: headings, lists, an imported Excel table, a chart and checkboxes"></video>
+  <h2>Main features</h2>
+  <ul>
+    <li>Create DOCX files with intuitive, powerful editing, and share them as PDF and HTML</li>
+    <li>Control your writing precisely with the ruler and crosshair cursor</li>
+    <li>Save your work as a pitex file and a text file at the same time</li>
+    <li>The main features of a Markdown editor: create and export MD files</li>
+    <li>Drag and drop pictures, YouTube clips and videos, and resize them as you like</li>
+    <li>A choice of capture tools, plus text extraction from phone photos sent by QR code</li>
+    <li>Open and edit web files with a live preview pane (V-Split Preview)</li>
+    <li>Links inside documents for cross-references, and web search for selected text right in the editor</li>
+  </ul>
+
+  <h2>AI translation and ChatGPT</h2>
+  <ul>
+    <li>AI translation into the language you choose (currently 12 languages)</li>
+    <li>Chat with ChatGPT to polish, translate and ask questions</li>
+    <li>Build games and apps with AI and check them at once in V-Split Preview</li>
+  </ul>
+
+  <h2>Pricing</h2>
+  <ul>
+    <li>Lifetime license: US$1.1 (tax included)</li>
+    <li>New users get 50,000 free tokens, once per PC</li>
+    <li>Top up tokens as you need them: KRW 1,700 per 100,000 tokens in Korea; elsewhere the same value in your local currency, as shown in the Store (tax included)</li>
+    <li>Sol (x2) is a more capable AI and uses twice as many tokens</li>
+  </ul>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>Windows 10 / Windows 11 (install from Microsoft Store)</li>
+  </ul>
+
+  <p style="text-align:center;margin-top:32px"><a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=en-us&amp;gl=US">Get it from Microsoft Store</a></p>
+</main>
+<footer><a href="../privacy.html">Privacy Policy</a> ・ <a href="../">한국어</a> ・ <a href="../ja/">日本語</a> ・ © pitex</footer>
+</body>
+</html>
