@@ -7,7 +7,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>pitex(파이텍스) — AI와 함께하는 윈도우 문서 편집기</title>   <!-- 검색 결과의 제목 -->
-<meta name="description" content="글·그림·유튜브를 한 화면에서 편집하고 docx·PDF·HTML·MD로 저장합니다. 화면 캡처 글자 추출, AI 번역(12개 언어), ChatGPT와 대화하기, 코드 실행 미리보기까지. 한 달 무료.">   <!-- 검색 결과 제목 아래의 설명 -->
+<meta name="description" content="글·그림·유튜브를 한 화면에서 편집하고 docx·PDF·HTML·MD로 저장합니다. 화면 캡처 글자 추출, AI 번역(12개 언어), ChatGPT와 대화하기, 코드 실행 미리보기까지.">   <!-- 검색 결과 제목 아래의 설명 -->
 <link rel="canonical" href="https://yunsong923-wq.github.io/pitex/">   <!-- 이 페이지의 정식 주소 -->
 <link rel="alternate" hreflang="ko" href="https://yunsong923-wq.github.io/pitex/">
 <link rel="alternate" hreflang="ja" href="https://yunsong923-wq.github.io/pitex/ja/">
@@ -17,9 +17,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="pitex(파이텍스) — AI와 함께하는 윈도우 문서 편집기">
-<meta property="og:description" content="글·그림·유튜브를 한 화면에서 편집하고 docx·PDF·HTML·MD로 저장합니다. 화면 캡처 글자 추출, AI 번역(12개 언어), ChatGPT와 대화하기, 코드 실행 미리보기까지. 한 달 무료.">
+<meta property="og:description" content="글·그림·유튜브를 한 화면에서 편집하고 docx·PDF·HTML·MD로 저장합니다. 화면 캡처 글자 추출, AI 번역(12개 언어), ChatGPT와 대화하기, 코드 실행 미리보기까지.">
 <meta property="og:url" content="https://yunsong923-wq.github.io/pitex/">
-<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/ko/shot1.jpg">
+<meta property="og:image" content="https://yunsong923-wq.github.io/pitex/ko/poster.jpg">
 <style>
   /* 화면 모양: 밝은 바탕, 가운데 정렬, 휴대폰에서도 읽기 좋게 */
   :root { --fg: #222; --muted: #666; --accent: #6a4fe0; --bg: #fafafc; }
@@ -32,8 +32,7 @@
   .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
   .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 10px; font-weight: 700; margin: 4px; }
   .btn.sub { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
-  .shots { display: grid; gap: 16px; margin: 32px 0; }
-  .shots img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  .demo { display: block; width: 100%; height: auto; margin: 32px 0; border-radius: 12px; background: #000; box-shadow: 0 4px 18px rgba(0,0,0,.25); }   /* 동영상 칸 */
   h2 { font-size: 22px; margin: 36px 0 10px; border-left: 5px solid var(--accent); padding-left: 10px; }
   ul { padding-left: 1.3em; }
   li { margin: 4px 0; }
@@ -48,16 +47,13 @@
   <img src="icons/icon-192.png" alt="pitex 아이콘">
   <h1>pitex — AI와 함께하는<br>윈도우 문서 편집기</h1>
   <p class="lead">글을 다듬고, 번역하고, 게임·앱까지 —<br>한 화면에서 쓰고, 수정하고, 실행합니다.</p>
-  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ko-kr&amp;gl=KR">Microsoft Store에서 받기 (한 달 무료)</a>
+  <a class="btn" href="https://apps.microsoft.com/detail/9NNR0MWG2Q4W?hl=ko-kr&amp;gl=KR">Microsoft Store에서 받기</a>
   <a class="btn sub" href="app/">브라우저에서 맛보기</a>
 </header>
 <main>
-  <!-- 화면 사진 3장 -->
-  <div class="shots">
-    <img src="ko/shot1.jpg" width="1280" height="720" alt="pitex 편집 화면: 글과 그림·말풍선을 함께 쓴 모습" loading="lazy">
-    <img src="ko/shot2.jpg" width="1280" height="720" alt="pitex 화면: 도형과 물결선으로 그린 그림일기" loading="lazy">
-    <img src="ko/shot3.jpg" width="1280" height="720" alt="pitex 화면: 체크 상자와 표로 만든 주간 계획" loading="lazy">
-  </div>
+  <!-- 검은 화면(다크 모드) 동영상: 소리 없이 저절로 재생되고 되풀이됨. 눌러서 멈추거나 소리를 켤 수 있음 -->
+  <video class="demo" src="ko/demo.mp4" poster="ko/poster.jpg" width="1920" height="1080" autoplay muted loop playsinline controls
+    aria-label="pitex 다크 모드에서 회의록을 쓰는 동영상: 제목, 목록, 엑셀 표 가져오기, 그래프, 체크 상자"></video>
   <h2>주요 기능</h2>
   <ul>
     <li>직관적이고 강력한 편집 기능으로 docx 파일을 만들고 PDF와 HTML로 공유</li>
@@ -79,7 +75,7 @@
 
   <h2>가격</h2>
   <ul>
-    <li>한 달 무료 사용 후 평생이용권 1,100원 (부가세 포함)</li>
+    <li>평생이용권 1,100원 (부가세 포함)</li>
     <li>처음 사용자에게 PC 한 대당 한 번, 5만 토큰 무료</li>
     <li>토큰은 필요한 만큼 충전: 10만 토큰당 1,700원 (부가세 포함)</li>
     <li>Sol(x2)은 더 뛰어난 AI를 써서 토큰이 2배로 듭니다</li>
